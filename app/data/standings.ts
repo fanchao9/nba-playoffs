@@ -27,11 +27,11 @@ export const teams: Team[] = [
   { id: 'ATL', name: 'Hawks', city: 'Atlanta', wins: 46, losses: 36, conference: 'East', seed: 6, status: 'playoffs' },
   { id: 'PHI', name: '76ers', city: 'Philadelphia', wins: 45, losses: 37, conference: 'East', seed: 7, status: 'playoffs' },
   { id: 'ORL', name: 'Magic', city: 'Orlando', wins: 45, losses: 37, conference: 'East', seed: 8, status: 'playoffs' },
-  { id: 'CHO', name: 'Hornets', city: 'Charlotte', wins: 44, losses: 38, conference: 'East', seed: 9, status: 'play-in' },
+  { id: 'CHA', name: 'Hornets', city: 'Charlotte', wins: 44, losses: 38, conference: 'East', seed: 9, status: 'play-in' },
   { id: 'MIA', name: 'Heat', city: 'Miami', wins: 43, losses: 39, conference: 'East', seed: 10, status: 'play-in' },
   { id: 'MIL', name: 'Bucks', city: 'Milwaukee', wins: 32, losses: 50, conference: 'East', status: 'eliminated' },
   { id: 'CHI', name: 'Bulls', city: 'Chicago', wins: 31, losses: 51, conference: 'East', status: 'eliminated' },
-  { id: 'BRK', name: 'Nets', city: 'Brooklyn', wins: 20, losses: 62, conference: 'East', status: 'eliminated' },
+  { id: 'BKN', name: 'Nets', city: 'Brooklyn', wins: 20, losses: 62, conference: 'East', status: 'eliminated' },
   { id: 'IND', name: 'Pacers', city: 'Indiana', wins: 19, losses: 63, conference: 'East', status: 'eliminated' },
   { id: 'WAS', name: 'Wizards', city: 'Washington', wins: 17, losses: 65, conference: 'East', status: 'eliminated' },
 
